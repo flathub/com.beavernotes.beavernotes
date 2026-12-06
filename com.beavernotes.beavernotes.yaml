@@ -13,7 +13,7 @@ finish-args:
   - --socket=wayland
   - --socket=fallback-x11
   - --talk-name=org.gtk.vfs.*
-  - --talk-name=org.freedesktop.secrets
+  - --talk-name=org.freedesktop.portal.Secret
   - --env=WEBKIT_DISABLE_COMPOSITING_MODE=1
 
 modules:
