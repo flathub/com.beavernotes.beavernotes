@@ -13,13 +13,15 @@ finish-args:
   - --socket=wayland
   - --socket=fallback-x11
   - --talk-name=org.gtk.vfs.*
+  - --talk-name=org.freedesktop.secrets
   - --env=WEBKIT_DISABLE_COMPOSITING_MODE=1
 
 modules:
   - name: beaver-notes
     buildsystem: simple
     build-commands:
-      - install -Dm0755 beaver-notes $FLATPAK_DEST/bin/beaver-notes
+      - install -Dm0755 bin/beaver-notes $FLATPAK_DEST/bin/beaver-notes
+      - install -Dm0755 lib/beaver-notes/beaver-notes $FLATPAK_DEST/lib/beaver-notes/beaver-notes
       - install -Dm0644 com.beavernotes.beavernotes.desktop $FLATPAK_DEST/share/applications/com.beavernotes.beavernotes.desktop
       - install -Dm0644 com.beavernotes.beavernotes.metainfo.xml -t $FLATPAK_DEST/share/metainfo/
       - install -Dm0644 icons/512x512.png $FLATPAK_DEST/share/icons/hicolor/512x512/apps/com.beavernotes.beavernotes.png
@@ -50,6 +52,7 @@ modules:
           MimeType=application/x-beaver-notes;text/markdown;text/plain;text/html;
           Keywords=note;notes;private;encrypted;
           StartupNotify=true
+          StartupWMClass=com.beavernotes.beaver-notes
 
       - type: file
         url: https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/c9178513/flatpak/com.beavernotes.beavernotes.metainfo.xml
