@@ -9,6 +9,7 @@ finish-args:
   - --filesystem=xdg-run/gvfs
   - --filesystem=xdg-run/gvfsd
   - --share=ipc
+  - --share=network
   - --socket=pulseaudio
   - --socket=wayland
   - --socket=fallback-x11
