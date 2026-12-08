@@ -9,6 +9,7 @@ finish-args:
   - --filesystem=xdg-run/gvfs
   - --filesystem=xdg-run/gvfsd
   - --share=ipc
+  - --share=network
   - --socket=pulseaudio
   - --socket=wayland
   - --socket=fallback-x11
@@ -29,14 +30,14 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.0/Beaver-Notes-5.0.0-x86_64.tar.gz
-        sha256: 4ad18e487d3a87a93a04ee9627bb8aac21733a12d96ca7230f888032a077501b
+        url: https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.1/Beaver-Notes-5.0.1-x86_64.tar.gz
+        sha256: 287ab3281165e9ff99750b177a86b45f0956ec0eefd5d3e71c2cc36f587b2bd0
 
       - type: archive
         only-arches:
           - aarch64
-        url: https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.0/Beaver-Notes-5.0.0-aarch64.tar.gz
-        sha256: 0d728a083c44dabb86ed9c53f783a63ee25f90abdf0461457987a129f15605ac
+        url: https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.1/Beaver-Notes-5.0.1-aarch64.tar.gz
+        sha256: c92d10afa9c3691c0eae2a1feea688123761d1299c521e989e46cd434f18e0f7
 
       - type: inline
         dest-filename: com.beavernotes.beavernotes.desktop
@@ -54,11 +55,11 @@ modules:
           StartupWMClass=com.beavernotes.beaver-notes
 
       - type: file
-        url: https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/4de4e94a65e97478f72fe8abe7158683ca537b2a/flatpak/com.beavernotes.beavernotes.metainfo.xml
-        sha256: 34dbf65662f8289db4e59c7ef8d86b133e31c66f2abc698f20c873c7d38ee578
+        url: https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/c9178513/flatpak/com.beavernotes.beavernotes.metainfo.xml
+        sha256: ac939a22c546ac9be21270d28a4a8afc821c6b7906d499335eb516e569bc8cc1
 
       - type: file
-        url: https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/v5.0.0/buildResources/icon.png
-        sha256: 0eb3eaa1091a3e12876d55832b553e6880629d9f6c54c881fdcf98dcb690ce2a
+        url: https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/9e78395c497aac29cf794686d99d76c6f901cb62/buildResources/icon.png
+        sha256: 565d9f97f86240f6721004b6149d048ed26ecb5efd6e0cf2460f1d230f744602
         dest: icons
         dest-filename: 512x512.png
